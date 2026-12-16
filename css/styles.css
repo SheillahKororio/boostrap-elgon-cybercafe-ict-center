@@ -11037,3 +11037,9 @@ p {
 h1{
   color: #800020;
 }
+.TSC{
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
